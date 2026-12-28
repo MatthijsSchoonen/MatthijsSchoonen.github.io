@@ -26,7 +26,8 @@
     "Pizzeria": "A pizza ordering and management application built with WinUI and ASP.NET. The application includes dashboards for managing different order statuses, as well as functionality for creating and editing pizzas, managing toppings, handling orders, and managing users.",
     "Latchpoint": "A 3D puzzle platformer built in Unity, centered around a grappling gun that can be used to navigate the environment and solve puzzles. The game combines grappling mechanics with lasers, pressure plates, doors, enemies, projectiles, and ziplines to create different challenges.",
     "Ascendium": "A 2D endless roguelike platformer built in Unity to experiment with procedural generation. Play as a knight and climb an infinite, procedurally generated tower where each floor introduces new platform layouts, enemies, and hazards. The goal is to climb as high as possible and beat your best run.",
-    "FrozenSounds": "A 3D platformer created collaboratively in Unity for Mini Jame Gam #52 under a strict 2.5-day deadline. Use freeze projectiles to freeze enemies and clouds, turning the environment into part of the gameplay as you navigate through a frozen world."
+    "FrozenSounds": "A 3D platformer created collaboratively in Unity for Mini Jame Gam #52 under a strict 2.5-day deadline. Use freeze projectiles to freeze enemies and clouds, turning the environment into part of the gameplay as you navigate through a frozen world.",
+    "Firework": "A local co-op multiplayer arena game where players compete to be the last person standing. Shoot fireworks at other players, dodge incoming attacks, and survive the chaos to claim victory!"
  },
   "nl": {
     "BrandName": "Matthijs",
@@ -55,6 +56,7 @@
     "Pizzeria": "Een applicatie voor het bestellen en beheren van pizza's, gebouwd met WinUI en ASP.NET. De applicatie bevat dashboards voor het beheren van verschillende bestelstatussen en biedt mogelijkheden om pizza's en toppings aan te maken en te bewerken, bestellingen te beheren en gebruikers te beheren.",
     "Latchpoint": "Een 3D puzzle-platformer gebouwd in Unity, waarbij een grijphaakgeweer centraal staat voor het navigeren door de omgeving en het oplossen van puzzels. De game combineert grapplingmechanieken met lasers, drukplaten, deuren, vijanden, projectielen en ziplines om verschillende uitdagingen te creëren.",
     "Ascendium": "Een 2D endless roguelike-platformer gebouwd in Unity om procedural generation te testen. Speel als een ridder en beklim een oneindige, procedureel gegenereerde toren waarin elke verdieping nieuwe platformindelingen, vijanden en gevaren introduceert. Het doel is om zo hoog mogelijk te komen en je beste run te verbeteren.",
-    "FrozenSounds": "Een 3D-platformer die samen met een teamgenoot in Unity is gemaakt voor Mini Jame Gam #52 binnen een strakke deadline van slechts 2,5 dagen. Gebruik bevriezingsprojectielen om vijanden en wolken te bevriezen en maak gebruik van de omgeving terwijl je door een bevroren wereld navigeert."
+    "FrozenSounds": "Een 3D-platformer die samen met een teamgenoot in Unity is gemaakt voor Mini Jame Gam #52 binnen een strakke deadline van slechts 2,5 dagen. Gebruik bevriezingsprojectielen om vijanden en wolken te bevriezen en maak gebruik van de omgeving terwijl je door een bevroren wereld navigeert.",
+    "FireworksShowdown": "Een lokale co-op multiplayer arenagame waarin spelers strijden om als laatste over te blijven. Schiet vuurwerk op andere spelers, ontwijk inkomende aanvallen en overleef de chaos om de overwinning te behalen!"
   }
 }
